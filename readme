@@ -1,0 +1,33 @@
+### Persona Club Registration Form 
+
+This is a small web project I made for **persona** recruitment task 
+
+This project is a clean, stylis and modern registration form built using **HTML & CSS**.
+
+The form is intended for collecting student details for **Persona** Club activities , 
+where students can register by entering their details like **Name, Email, Phone Number, Year, Semester, and Club Interest**. (these are the required field)
+
+### Key Heightlight
+
+- Clean and minimal design and background (with blend of color like orange , violet, yellow, blue, and pink)
+
+- Responsive design (works on mobile & desktop)
+
+- Input fields with proper labels and validation 
+
+- Centered form layout with smooth styling 
+
+- Interactive hover effect on the submit button with mix of color like violet , blue, sky blue etc. with hover effect added with cursor button.
+
+
+### What it Does
+
+-Lets users enter Name, Phone, Email 
+-Choose Year, Semester, and Club Interest 
+-Looks neat on both mobile & desktop 
+-Fancy gradient background 
+-Button changes color when hovered
+
+
+
+That’s it. No backend yet, but a perfect front-end demo! 

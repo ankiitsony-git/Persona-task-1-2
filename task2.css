@@ -1,0 +1,150 @@
+
+
+
+
+
+
+.header                           /* this is header file for form wil all iten centre allined           */
+ {
+      text-align: center;
+      
+
+
+
+
+
+
+    }
+
+    .header img      /* this is for image in the header  */
+    
+    {                     
+      width: 90px;
+      
+
+
+
+
+
+    }
+
+    .header h2     /* this is for heading in the header  which include font size and colour */
+    
+    {
+      font-size: 22px;
+      color: #110347;
+
+
+
+
+
+
+    }
+
+
+
+
+
+    body      /* this is for body part of the form which include background colour and allignment of the form in the centre of the page , include height and paddling */
+    {
+       background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fad390, #a18cd1, #fbc2eb);
+
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 110vh;
+      padding: 25px;
+
+
+
+
+
+
+    }
+
+    .container /* this is for the container of the form which include background colour , width ,paddling and border radius of the form */
+    {
+      background: #fff;
+      width: 100%;
+      width: 400px;
+      padding: 25px;
+      border-radius: 12px;
+      
+
+
+
+
+
+
+
+    }
+
+    
+    form /* this is for the form which include flex direction and gap between the input fields of the form */
+    {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+
+
+
+
+
+    }
+
+    label /* this is for the label of the input fields which include font size , colour , margin bottom and display block */
+     {
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 4px;
+      display: block;
+
+
+
+
+    }
+
+    input, select /* this is for the input fields and select fields which include width , paddling , border , border radius and font size */
+    
+    {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 12px;
+      font-size: 14px;
+      
+
+
+
+
+
+    }
+
+   
+
+    button  /* this is for the button which include paddling , background colour , font size , border radius and cursor pointer */
+    {
+      padding: 12px;
+      background: linear-gradient(135deg, #4facfe, #7366ff);
+
+      color: #fff;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+
+
+
+
+      
+    }
+
+    button:hover /* this is for the button hover effect which include background colour change on hover */
+     {
+      background: #357ABD;background: linear-gradient(135deg, #b943dd, #2ea5cc);
+
+
+
+      
+    }

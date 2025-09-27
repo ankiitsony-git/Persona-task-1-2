@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Registration Form for PERSONA</title>    
+<!-- linking css file -->
+  <link href="task2.css" rel="stylesheet">                 
+
+</head>
+
+<!-- body part start -->
+<body>
+ 
+
+
+  <div class="container">  <!--this div is of the whole container of the form-->
+    <div class="header"><!-- div container for header  div won't be visible on main page  -->
+      
+
+        
+      <img src="/persona logo1.png" alt="Persona Club Logo">                    <!-- to link image -->
+      <h2> Register For Persona</h2>
+    </div>
+
+    <form>                                                                       <!--form start-->
+      <div> 
+        <label for="name"> Name</label>
+        <input type="text"  placeholder="Enter your full name"  id="name" name="name" required> <!--inpute type is text for the name of the person registring-->
+      </div>
+
+      
+
+      <div>
+        <label for="phone">Phone Number</label>                                             <!--inpute type is telephone for the phone number of the person registring-->
+        <input type="tel"  placeholder="Enter your phone number"  id="phone" name="phone"  required>
+      </div>
+
+<div>
+        <label for="email">Email Id</label>
+        <input type="email" placeholder="Enter your email id" id="email" name="email"     required>
+      </div>
+
+
+      <div>
+        <label for="year">Year of Study</label>
+        <select id="year" name="year" required>               <!--here we are using select insted of input as we have to give option-->
+          <option value="" disabled selected>Select your year</option>
+          <option>1st Year</option>
+          <option>2nd Year</option>
+          <option>3rd Year</option>
+          <option>4th Year</option>
+        </select>
+      </div>
+<div>
+        <label for="semester">Semester</label>
+    <select id="semester" name="semester" required>          <!--here we are using select insted of input as we have to give option-->
+          <option value="" disabled selected>select your semester</option>
+          <option>1st semester   </option>
+          <option>2nd  semester </option>
+          <option>3rd semester  </option>
+          <option>4th  semester </option>
+          <option>5th semester   </option>
+          <option>6th semester   </option>
+          <option>7th semester   </option>
+          <option>8th semester   </option>
+        </select>
+      </div>
+
+<div>
+        <label for="club">Area Of Intrest For Club</label>
+        <select id="club" name="club" required>                      <!--here we are using select insted of input as we have to give option-->
+          <option value="" disabled selected>Select your Club</option>
+          <option>Graphic Department</option>
+          <option>SMM Department</option>
+          <option>Content Department</option>
+          <option>PR Department</option>
+          <option>Tech Department</option>
+          <option>Video Editing Department</option>
+          
+        </select>
+      </div>
+
+
+
+
+
+
+      
+
+      <button type="submit">Register</button>                        <!---this is the registration button -->
+    </form>
+  </div>
+
+</body>
+</html>
